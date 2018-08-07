@@ -2,7 +2,7 @@
 
 Client server lighting control system.
 
-Server
+[[Server]]
 
-Clients
+[[Clients]]
 
