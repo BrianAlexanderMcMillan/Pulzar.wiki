@@ -1,0 +1,1 @@
+Process checks DMX arrays in shared memory and then sends DMX packets using OLA API.
