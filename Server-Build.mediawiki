@@ -8,3 +8,7 @@ $ git clone https://github.com/BrianAlexanderMcMillan/Pulzar.git
 
 Start playing
 
+To update the target server to the latest versions from GitHub:
+<pre>
+$ git pull
+</pre>
